@@ -1,0 +1,10 @@
+{
+  "name": "neon-drift-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny fixed-timestep browser game engine (Canvas 2D) with a Neon Drift demo. Zero dependencies.",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "python -m http.server 8040"
+  }
+}

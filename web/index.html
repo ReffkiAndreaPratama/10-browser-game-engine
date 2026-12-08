@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Drift — browser engine demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>Neon Drift</h1>
+    <p class="sub">Demo game for the browser engine in <code>engine/</code> · fixed-timestep simulation, Canvas 2D rendering.</p>
+  </header>
+  <div class="hud">
+    <span>Score <strong id="hud-score">0</strong></span>
+    <span>Wave <strong id="hud-wave">1</strong></span>
+    <span>Lives <strong id="hud-lives">♥♥♥</strong></span>
+    <span class="hint">Arrows/WASD fly · Space fire · P pause · R restart</span>
+  </div>
+  <canvas id="game" width="960" height="600"></canvas>
+  <p class="note">Steering: ←/→ or A/D rotate, ↑/W thrust, Space shoot. Clear the wave, chase the splits, don't get hit.</p>
+</main>
+<script src="../engine/core.js"></script>
+<script src="../engine/engine.js"></script>
+<script src="../game/asteroids.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
